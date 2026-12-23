@@ -1,0 +1,35 @@
+[
+  {
+    "id": "building-001",
+    "name": "Административное здание",
+    "category": "Здания",
+    "icon": "mdi-office-building",
+    "description": "Три этажа, окна и крыша",
+    "modelUrl": "/models/buildings/office.glb",
+    "thumbnail": null,
+    "objects": {
+      "part-0": {
+        "type": "Конструкция",
+        "description": "Стены первого этажа"
+      }
+    }
+  },
+  {
+    "id": "bridge-001",
+    "name": "Мост",
+    "category": "Инфраструктура",
+    "icon": "mdi-bridge",
+    "description": "Пролёт, опоры, ограждения",
+    "modelUrl": "/models/infrastructure/bridge.glb",
+    "thumbnail": null
+  },
+  {
+    "id": "pump-001",
+    "name": "Насосный агрегат",
+    "category": "Оборудование",
+    "icon": "mdi-pump",
+    "description": "Двигатель, насос, трубы",
+    "modelUrl": "/models/equipment/pump.glb",
+    "thumbnail": null
+  }
+]

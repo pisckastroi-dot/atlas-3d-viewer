@@ -1,0 +1,18 @@
+{
+  "name": "atlas-3d-viewer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "models": "node scripts/make-models.mjs"
+  },
+  "dependencies": {
+    "nuxt": "4.5.2",
+    "vue": "^3.5.0",
+    "three": "0.187.0",
+    "vuetify": "4.4.2",
+    "@mdi/font": "7.4.47"
+  }
+}
